@@ -1,0 +1,6 @@
+{
+  "name": "LumenTrail — Neon Mouse Trail Studio",
+  "description": "Design compact, silky-smooth neon particle mouse trails in the browser and export a zero-install click-through overlay for Windows 11 with instant normal-mouse toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
